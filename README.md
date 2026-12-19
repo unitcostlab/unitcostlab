@@ -1,13 +1,13 @@
-# Wenbin Wang
+# UnitCostLab
 
-**Founder & Builder · [UnitCostLab](https://unitcostlab.com)**  
+**Agent-Native Meta-API Studio · [unitcostlab.com](https://unitcostlab.com)**  
 Building deterministic **Agent-Native Meta-APIs**, **Remote MCP Servers**, and engineering calculators for global cross-border supply chain, US-China tariff compliance, and packaging optimization.
 
 ---
 
 ### Featured Production Project
 
-#### [`unitcostlab-meta-api`](https://github.com/Iamwangwenbin/unitcostlab-meta-api) — US-China Landed Cost, 2026 Tariff & Compliance Meta-API / MCP
+#### [`unitcostlab-meta-api`](https://github.com/unitcostlab/unitcostlab-meta-api) — US-China Landed Cost, 2026 Tariff & Compliance Meta-API / MCP
 A single deterministic `<1.5s` machine-first endpoint replacing 5 manual customs & sourcing lookups, backed by **9,627 live official USITC `2026HTSRev24` lines** in SQLite + FTS5:
 
 - **Live Gateway**: [`https://api.unitcostlab.com`](https://api.unitcostlab.com/) · [`OpenAPI 3.1`](https://api.unitcostlab.com/openapi.json) · [`Health & Schedule`](https://api.unitcostlab.com/healthz)
