@@ -1,23 +1,43 @@
 # UnitCostLab
 
-**Agent-Native Meta-API Studio · [unitcostlab.com](https://unitcostlab.com)**  
-Building deterministic **Agent-Native Meta-APIs**, **Remote MCP Servers**, and engineering calculators for global cross-border supply chain, US-China tariff compliance, and packaging optimization.
+**Agent-Native Meta-API Studio & Remote MCP Gateway · [api.unitcostlab.com](https://api.unitcostlab.com) · [unitcostlab.com](https://unitcostlab.com)**  
+UnitCostLab is the umbrella brand for all our Meta-APIs across industries. Each endpoint serves a distinct audience and workflow with deterministic rules, zero-cost official APIs, compact JSON outputs, and a strict `$0.00` zero-charge contract on errors.
+
+[![Live API v1.6.0](https://img.shields.io/badge/API%20v1.6.0-api.unitcostlab.com-f2a33f?style=flat-square)](https://api.unitcostlab.com/healthz)
+[![44 Standalone Docs](https://img.shields.io/badge/Tool%20Docs-44%20Standalone%20Pages-0969da?style=flat-square)](https://github.com/unitcostlab/unitcostlab-meta-api/blob/main/docs/tools/README.md)
+[![MCP v1.6.0](https://img.shields.io/badge/MCP%20v1.6.0-38%20Tools-6f42c1?style=flat-square)](https://api.unitcostlab.com/mcp)
+[![Apify Store](https://img.shields.io/badge/Apify%20Store-5%20Actors%20%C2%B7%2050%20Tasks-00c853?style=flat-square)](https://apify.com/unitcostlab)
+[![Glama MCP](https://img.shields.io/badge/Glama%20MCP-100%25%20Profile-8957e5?style=flat-square)](https://glama.ai/mcp/connectors/com.unitcostlab.api/cn-us-landed-cost)
+[![x402](https://img.shields.io/badge/x402-Base%20USDC-0052ff?style=flat-square)](https://api.unitcostlab.com/)
 
 ---
 
-### Featured Production Project
+### Production Flagship · [`unitcostlab-meta-api`](https://github.com/unitcostlab/unitcostlab-meta-api) (`v1.6.0`)
 
-#### [`unitcostlab-meta-api`](https://github.com/unitcostlab/unitcostlab-meta-api) — US-China Landed Cost, 2026 Tariff & Compliance Meta-API / MCP
-A single deterministic `<1.5s` machine-first endpoint replacing 5 manual customs & sourcing lookups, backed by **9,627 live official USITC `2026HTSRev24` lines** in SQLite + FTS5:
+One unified production gateway serving **44 products and 171 scenarios**:
 
-- **Live Gateway**: [`https://api.unitcostlab.com`](https://api.unitcostlab.com/) · [`OpenAPI 3.1`](https://api.unitcostlab.com/openapi.json) · [`Health & Schedule`](https://api.unitcostlab.com/healthz)
-- **Remote MCP (Streamable HTTP)**: `https://api.unitcostlab.com/mcp` (`calculate_cn_us_landed_cost`)
-- **Tariff & Compliance Engine**: Column 1 MFN + Section 301 Lists 1–4A + July 2026 +12.5% Section 301 Forced Labor (`9903.05.31` / `9903.05.43`) + Section 232 + CBP FY2027 MPF/HMF + Volumetric Weight Optimization + Live US CPSC Recalls API
-- **Multi-Rail Agent Monetization**: `x402` (Base Mainnet USDC) · Apify Standby MCP (Pay-Per-Event) · Monid Connector · Stripe Prepaid Credit Packs
+- **38 Synchronous REST & Streamable HTTP MCP APIs** (`160` built-in scenarios, `3–24 credits = $0.03–$0.24` per valid result)
+- **6 Asynchronous Monitors** (`11` built-in scenarios, `6–12 credits = $0.06–$0.12` per preview or first report claim via prepaid key at [`GET /v1/monitors`](https://api.unitcostlab.com/v1/monitors); repeat claims cost `$0.00`)
+- **Browse Every Tool Page on GitHub:** [**All 44 Standalone Tool Docs (`docs/tools/README.md`)**](https://github.com/unitcostlab/unitcostlab-meta-api/blob/main/docs/tools/README.md)
+- **Live Portal & Specs:** [`/tools`](https://api.unitcostlab.com/tools) · [`/openapi.json`](https://api.unitcostlab.com/openapi.json) · [`/mcp`](https://api.unitcostlab.com/mcp) · [`/v1/monitors`](https://api.unitcostlab.com/v1/monitors) · [`/llms.txt`](https://api.unitcostlab.com/llms.txt) · [`/healthz`](https://api.unitcostlab.com/healthz)
+
+#### Vertical Catalog & Apify 5-Actor Store Matrix (`50` Live Public Tasks)
+
+| Vertical / Track | Products | Scope & Audiences | GitHub Docs & Apify Store |
+| :--- | :---: | :--- | :--- |
+| **Trade, Tariffs & Sourcing** | 10 APIs | CN/HK→US landed cost (`USITC 2026HTSRev24`), FBA/UPS/FedEx fee cliffs, reverse FOB, China/HK supplier & lab certs, 1688 MOQ, customs BOL, collectibles & sourcing briefs | [Docs](https://github.com/unitcostlab/unitcostlab-meta-api/blob/main/docs/tools/README.md#trade-tariffs--sourcing-10-apis) · [Apify Actor](https://apify.com/unitcostlab/unitcostlab-trade-sourcing-mcp) |
+| **Compliance, HR & Ad QA** | 9 APIs | US CPSC eFiling/recalls, 18-state pay transparency, EU Omnibus/UK DMCC/FTC promo law, ATS job verification, ad-landing drift, EU KYB, NHTSA vehicle recalls, food allergens & NWS venue weather | [Docs](https://github.com/unitcostlab/unitcostlab-meta-api/blob/main/docs/tools/README.md#compliance-hr--ad-qa-9-apis) · [Apify Actor](https://apify.com/unitcostlab/unitcostlab-compliance-legal-mcp) |
+| **DevSecOps, Mobile & RAG** | 7 APIs | iOS/Android SDK privacy manifest diff, npm/PyPI OSV & license gate, RAG citation freshness, academic DOI retractions, app review triage, major OSS upgrades & AI site readiness | [Docs](https://github.com/unitcostlab/unitcostlab-meta-api/blob/main/docs/tools/README.md#devsecops-mobile--rag-7-apis) · [Apify Actor](https://apify.com/unitcostlab/unitcostlab-devops-software-mcp) |
+| **Market, Pricing & Content Intel** | 12 APIs | B2B payee/RDAP checks, Shopify catalog & SaaS pricing diffs, local hours/holidays, SERP clustering, topic echo, return vs. rewrite triage, branch reviews, FAQ gaps, brand/channel prices, place dedupe & music catalog splits | [Docs](https://github.com/unitcostlab/unitcostlab-meta-api/blob/main/docs/tools/README.md#market-pricing--content-intel-12-apis) · [Apify Actor](https://apify.com/unitcostlab/unitcostlab-ecommerce-intel-mcp) |
+| **Asynchronous Monitors** | 6 Monitors | Multi-snapshot versioned diff jobs for GEO vs. SEO visibility, post-funding/federal hiring velocity, SEC rumor/earnings clocks, competitor ad angles, SaaS churn triggers & patent prior-art timelines | [Docs](https://github.com/unitcostlab/unitcostlab-meta-api/blob/main/docs/tools/README.md#asynchronous-scheduled-monitors-6-products--11-scenarios) · [`/v1/monitors`](https://api.unitcostlab.com/v1/monitors) |
+
+- **Full 38-API Studio Actor:** [UnitCostLab on Apify Store](https://apify.com/unitcostlab/unitcostlab-meta-api) (`50` Public Tasks across 5 Store Actors)
+- **MCP Discovery:** [Official MCP Registry (`v1.6.0`)](https://registry.modelcontextprotocol.io/v0.1/servers/com.unitcostlab.api%2Fcn-us-landed-cost/versions/latest) · [Glama MCP Connector (`100%` Profile)](https://glama.ai/mcp/connectors/com.unitcostlab.api/cn-us-landed-cost)
+- **Billing & Payment Rails:** Unified `cent_v2` prepaid credit ledger (`1 credit = $0.01`) across Stripe Prepaid REST/MCP, `x402` Base Mainnet USDC (`eip155:8453`), Apify Pay-Per-Event, and Monid Connector — with **`$0.00` on all `400/401/402/413/429/503` errors**.
 
 ---
 
-### Live Engineering Suite at [unitcostlab.com](https://unitcostlab.com)
+### Free Interactive Engineering Suite at [unitcostlab.com](https://unitcostlab.com)
 
 | Tool | Focus |
 | :--- | :--- |
@@ -32,4 +52,4 @@ A single deterministic `<1.5s` machine-first endpoint replacing 5 manual customs
 
 ### Core Stack
 
-`TypeScript` · `Node.js 24` · `Hono` · `Zod` · `SQLite FTS5` · `Model Context Protocol (MCP)` · `x402 (Base USDC)` · `Docker` · `Caddy`
+`TypeScript` · `Node.js 24` · `Hono` · `Zod` · `SQLite FTS5` · `Model Context Protocol (MCP)` · `x402 (Base USDC)` · `Apify` · `Docker` · `Caddy`
